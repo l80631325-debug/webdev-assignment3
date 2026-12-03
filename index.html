@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lakshmi's responsive personal portfolio website.">
+  <title>Lakshmi | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#top">Lakshmi<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Lakshmi</span></h1>
+        <h2 class="animated-role">Aspiring Web Developer</h2>
+        <p class="hero-copy">I enjoy creating clean, responsive and user-friendly websites while learning new web technologies.</p>
+        <a class="button" href="#projects">Explore My Work</a>
+      </div>
+      <div class="profile-wrap" aria-label="Profile illustration">
+        <div class="profile-circle"><span class="profile-initial">L</span></div>
+        <span class="sparkle sparkle-one">✦</span>
+        <span class="sparkle sparkle-two">✧</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+      </div>
+      <p class="about-text">I am Lakshmi, a student interested in web development and technology. I like turning ideas into simple and attractive digital experiences. I am currently strengthening my skills in HTML, CSS and JavaScript, and I enjoy learning by building practical projects.</p>
+      <p class="student-id">Roll Number: 2601201016</p>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I AM LEARNING</p>
+          <h2>My Skills</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon">⌘</span><h3>HTML</h3><p>Semantic page structure</p></article>
+          <article class="skill-card"><span class="skill-icon">✿</span><h3>CSS</h3><p>Styling and responsive layouts</p></article>
+          <article class="skill-card"><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Interactive web experiences</p></article>
+          <article class="skill-card"><span class="skill-icon">▦</span><h3>Flexbox & Grid</h3><p>Modern layout techniques</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+        <h2>My Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <h3>Personal Portfolio</h3>
+          <p>A responsive one-page website to introduce myself, share my skills and display my work.</p>
+          <span class="tag">HTML · CSS</span>
+        </article>
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <h3>Real Estate Website</h3>
+          <p>A sample property website concept with clear sections and an easy-to-use layout.</p>
+          <span class="tag">Web Design</span>
+        </article>
+        <article class="project-card">
+          <div class="project-number">03</div>
+          <h3>Learning Projects</h3>
+          <p>Small practice projects created to improve my coding and problem-solving skills.</p>
+          <span class="tag">Practice</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Contact Me</h2>
+          <p class="contact-copy">Have a question or want to collaborate on a project? Send me a message.</p>
+        </div>
+        <form class="contact-form" action="mailto:lakshmi@example.com" method="post" enctype="text/plain">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+          <button class="button" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Lakshmi · Roll No. 2601201016</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
